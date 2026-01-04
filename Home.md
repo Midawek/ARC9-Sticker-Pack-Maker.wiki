@@ -3,9 +3,9 @@
 # Hi! Welcome to the official [ARC9] Sticker Pack Maker ++!
 
 ## Index
-- FAQ
-- Use of the program
-- Using from source
-- Contributing
+- [FAQ](https://github.com/Midawek/ARC9-Sticker-Pack-Maker/wiki/FAQ)
+- [Use of the program](https://github.com/Midawek/ARC9-Sticker-Pack-Maker/wiki/Use-of-program)
+- [Using from source](https://github.com/Midawek/ARC9-Sticker-Pack-Maker/wiki/Using-from-source)
+- [Contributing](https://github.com/Midawek/ARC9-Sticker-Pack-Maker/wiki/Contributing)
 
 ⚠️This wiki in it's early stages of writing so most of it will be stubs and unfinished!!⚠️
